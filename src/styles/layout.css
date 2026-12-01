@@ -451,6 +451,12 @@
   display: none;
 }
 
+/* With the student details hidden, nothing fills the middle of the header,
+   so push Import and Settings to the right edge. */
+.is-empty .tb-btn {
+  margin-left: auto;
+}
+
 .get-started summary {
   display: flex;
   align-items: center;
